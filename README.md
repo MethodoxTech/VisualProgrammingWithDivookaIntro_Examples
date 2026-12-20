@@ -4,6 +4,8 @@ The Divooka documents the book *Visual Programming with Divooka: A Hands-On Intr
 
 Written by the book's own generator from the book's sources at revision ee07a69; each link below is pinned to that revision.
 
+Licensed under [CC BY 4.0](LICENSE), as the book is: you may share and adapt them with attribution.
+
 ## Basics
 
 - [Connected Nodes](https://cdn.jsdelivr.net/gh/MethodoxTech/VisualProgrammingWithDivookaIntro_Examples@book-ee07a69/Basics/Connected%20Nodes.dvk)
